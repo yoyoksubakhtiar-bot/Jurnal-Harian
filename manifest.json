@@ -2,7 +2,7 @@
   "name": "Jurnal Harian",
   "short_name": "Jurnal",
   "description": "Aplikasi jurnal harian pribadi",
-  "start_url": "/",
+  "start_url": "/Jurnal-Harian/",
   "display": "standalone",
   "background_color": "#faf9f6",
   "theme_color": "#faf9f6",
